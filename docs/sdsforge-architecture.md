@@ -1,9 +1,10 @@
 # sdsforge: architecture & design decisions
 
 Internal design reference for the `sdsconv` → `sdsforge` expansion. Pairs with
-`docs/migration-from-sdsconv.md` (user-facing naming/compat doc). Nothing in
-this document is implemented yet — it is the agreed spec for the commits that
-follow this one.
+`docs/migration-from-sdsconv.md` (user-facing naming/compat doc). This was written as the spec before implementation;
+the rename and the `generate` feature have since shipped. Sections written in
+the future tense, and the baseline snapshot at the end, record the state at the
+time of writing.
 
 ## Product scope
 

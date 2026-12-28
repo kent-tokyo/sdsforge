@@ -4,6 +4,8 @@
 
 [日本語](README_ja.md) | [中文](README_zh.md)
 
+> **Chemilva:** the core conversion, validation, generation and rendering features are also available in [Chemilva](https://github.com/kent-tokyo/chematic/blob/main/docs/chemilva/sdsforge.md) (`chemilva mhlw`). The desktop GUI and REST server are not ported and remain here.
+
 ---
 
 ## Install
@@ -295,7 +297,7 @@ Download the desktop app: [macOS](https://github.com/kent-tokyo/sdsforge/release
 
 ```toml
 [dependencies]
-sdsforge-core = "0.4"
+sdsforge-core = "0.6"
 ```
 
 See [sdsforge_core/README.md](./sdsforge_core/README.md) for the Rust API.
