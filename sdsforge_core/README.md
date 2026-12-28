@@ -29,7 +29,7 @@ Supports documents in **Japanese**, **English**, **Simplified Chinese**, and **T
 
 ```toml
 [dependencies]
-sdsforge-core = "0.4"
+sdsforge-core = "0.6"
 ```
 
 ---

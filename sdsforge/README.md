@@ -240,7 +240,7 @@ The conversion engine is available as a standalone library:
 
 ```toml
 [dependencies]
-sdsforge-core = "0.4"
+sdsforge-core = "0.6"
 ```
 
 ---

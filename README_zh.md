@@ -6,6 +6,8 @@
 
 [English](README.md) | [日本語](README_ja.md)
 
+> **Chemilva：** 转换、校验、生成和输出等主要功能也可在 [Chemilva](https://github.com/kent-tokyo/chematic/blob/main/docs/chemilva/sdsforge.md)（`chemilva mhlw`）中使用。桌面 GUI 和 REST 服务器未移植，仍保留在 sdsforge。
+
 ---
 
 ## 安装
@@ -259,7 +261,7 @@ sdsforge
 
 ```toml
 [dependencies]
-sdsforge-core = "0.4"
+sdsforge-core = "0.6"
 ```
 
 **Crate：** [`sdsforge`](https://crates.io/crates/sdsforge) · [`sdsforge-core`](https://crates.io/crates/sdsforge-core)

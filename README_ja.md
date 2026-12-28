@@ -4,6 +4,8 @@
 
 [English](README.md) | [中文](README_zh.md)
 
+> **Chemilva:** 変換・検証・生成・出力の主な機能は [Chemilva](https://github.com/kent-tokyo/chematic/blob/main/docs/chemilva/sdsforge.md)（`chemilva mhlw`）でも使えます。デスクトップ GUI と REST サーバーは移植しておらず、引き続き sdsforge にあります。
+
 ---
 
 ## インストール
@@ -293,7 +295,7 @@ sdsforge
 
 ```toml
 [dependencies]
-sdsforge-core = "0.4"
+sdsforge-core = "0.6"
 ```
 
 Rust API 詳細 → [sdsforge_core/README_ja.md](./sdsforge_core/README_ja.md)
