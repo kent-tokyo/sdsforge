@@ -6,7 +6,7 @@
 
 [English](README.md) | [日本語](README_ja.md)
 
-> **Chemilva：** 转换、校验、生成和输出等主要功能也可在 [Chemilva](https://github.com/kent-tokyo/chematic/blob/main/docs/chemilva/sdsforge.md)（`chemilva mhlw`）中使用。桌面 GUI 和 REST 服务器未移植，仍保留在 sdsforge。
+> **Chemilva：** 转换、校验、生成和输出等主要功能也可在 [Chemilva](https://github.com/kent-tokyo/chemilva/blob/master/docs/chemilva/sdsforge.md)（`chemilva mhlw`）中使用（[chemilva.com](https://chemilva.com/zh/)）。桌面 GUI 和 REST 服务器未移植，仍保留在 sdsforge。
 
 ---
 

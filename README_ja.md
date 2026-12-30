@@ -4,7 +4,7 @@
 
 [English](README.md) | [中文](README_zh.md)
 
-> **Chemilva:** 変換・検証・生成・出力の主な機能は [Chemilva](https://github.com/kent-tokyo/chematic/blob/main/docs/chemilva/sdsforge.md)（`chemilva mhlw`）でも使えます。デスクトップ GUI と REST サーバーは移植しておらず、引き続き sdsforge にあります。
+> **Chemilva:** 変換・検証・生成・出力の主な機能は [Chemilva](https://github.com/kent-tokyo/chemilva/blob/master/docs/chemilva/sdsforge.md)（`chemilva mhlw`）でも使えます（[chemilva.com](https://chemilva.com/ja/)）。デスクトップ GUI と REST サーバーは移植しておらず、引き続き sdsforge にあります。
 
 ---
 

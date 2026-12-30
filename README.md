@@ -4,7 +4,7 @@
 
 [日本語](README_ja.md) | [中文](README_zh.md)
 
-> **Chemilva:** the core conversion, validation, generation and rendering features are also available in [Chemilva](https://github.com/kent-tokyo/chematic/blob/main/docs/chemilva/sdsforge.md) (`chemilva mhlw`). The desktop GUI and REST server are not ported and remain here.
+> **Chemilva:** the core conversion, validation, generation and rendering features are also available in [Chemilva](https://github.com/kent-tokyo/chemilva/blob/master/docs/chemilva/sdsforge.md) (`chemilva mhlw`); see [chemilva.com](https://chemilva.com). The desktop GUI and REST server are not ported and remain here.
 
 ---
 
